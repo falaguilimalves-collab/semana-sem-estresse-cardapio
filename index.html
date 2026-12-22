@@ -1,0 +1,122 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Semana Sem Estresse — cardápio da semana + lista de compras automática</title>
+<meta name="description" content="Monte o cardápio da semana do seu jeito — emagrecer, economizar, ganhar massa, praticidade ou família saudável — e receba a lista de compras pronta.">
+<style>
+:root{--cream:#FBF5EA;--paper:#FFFDF8;--ink:#2B2118;--green:#24513B;--green2:#2F6B4F;--tomato:#C94F30;--mustard:#E3A72F;--line:#E7DAC4;--muted:#7A6A58}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--cream);color:var(--ink);line-height:1.5}
+h1,h2,.serif{font-family:Georgia,'Times New Roman',serif;line-height:1.12}
+.wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+header{background:var(--green);color:#F7EFDD;padding:14px 0}
+.logo{font-family:Georgia,serif;font-size:22px;font-weight:700}.logo span{color:var(--mustard)}
+.hero{padding:38px 0 8px}.hero h1{font-size:clamp(30px,6vw,52px);margin:0 0 10px}
+.hero p{font-size:17px;color:var(--muted);max-width:620px;margin:0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px;margin:18px 0;box-shadow:0 2px 10px rgba(90,60,20,.06)}
+label{font-weight:700;font-size:14px;display:block;margin:14px 0 6px}
+select,input[type=number]{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:12px;font-size:16px;background:#fff}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 14px;font-size:15px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--green);color:#fff;border-color:var(--green)}
+.btn{display:inline-block;background:var(--tomato);color:#fff;border:0;border-radius:14px;padding:15px 26px;font-size:17px;font-weight:800;cursor:pointer;text-decoration:none;text-align:center}
+.btn:active{transform:scale(.99)}.btn.green{background:var(--green2)}.btn.ghost{background:#fff;color:var(--green);border:1.5px solid var(--green)}
+.grid{display:grid;grid-template-columns:1fr;gap:14px}@media(min-width:760px){.grid{grid-template-columns:1fr 1fr}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}}
+.day h3{margin:0 0 4px;font-family:Georgia,serif;font-size:20px}
+.meal{border-top:1px dashed var(--line);padding:12px 0}.meal:first-of-type{border-top:0}
+.tag{display:inline-block;background:#F3E7CF;color:#7A5510;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;margin-right:6px}
+.swap{float:right;background:none;border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer;font-size:13px;font-weight:700;color:var(--green)}
+ul.shop{list-style:none;padding:0;margin:0}ul.shop li{display:flex;justify-content:space-between;padding:9px 2px;border-bottom:1px solid #F0E4CE}
+footer{color:var(--muted);font-size:13px;padding:30px 0 44px}
+.price{font-size:44px;font-weight:900;color:var(--green)}.price small{font-size:16px;color:var(--muted);font-weight:600}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:700;cursor:pointer}
+.check{list-style:none;padding:0}.check li{padding:7px 0 7px 30px;position:relative}.check li:before{content:'✓';position:absolute;left:0;color:var(--green2);font-weight:900}
+@media print{header,.no-print{display:none}body{background:#fff}.card{box-shadow:none;break-inside:avoid}}
+.cta{position:sticky;bottom:12px}.heroimg{width:100%;height:auto;border-radius:20px;margin:20px 0 4px;display:block}.demo-grid{display:grid;gap:12px}@media(min-width:760px){.demo-grid{grid-template-columns:1fr 1fr 1fr}}.demo-day{background:#FFF8EA;border:1px solid var(--line);border-radius:14px;padding:14px}.demo-day b{font-family:Georgia,serif}.locked{filter:blur(3px);user-select:none}.demo-note{font-size:14px;color:var(--muted)}.old{text-decoration:line-through;color:var(--muted)}</style></head><body>
+<header><div class="wrap logo">Semana <span>Sem Estresse</span></div></header>
+<main class="wrap">
+<section class="hero"><h1>Chega de abrir a geladeira e pensar: “o que eu faço hoje?”</h1>
+<img class="heroimg" src="img/hero-comida.webp" width="1200" height="800" alt="Prato brasileiro caseiro com arroz, feijão, frango grelhado, farofa, couve e vinagrete" fetchpriority="high">
+<p>O <b>Semana Sem Estresse</b> monta almoço e jantar da sua semana inteira em 1 minuto — <b>de acordo com o seu objetivo</b> e pro tamanho da sua casa — e já entrega a lista de compras com as quantidades somadas.</p>
+<div class="card"><span class="old">de R$ 97</span><div class="price">R$ 47 <small>pagamento único</small></div>
+<p style="margin:6px 0 16px;color:var(--muted)">Acesso imediato após a confirmação. Garantia de 7 dias: se não servir pra sua casa, devolvemos seu dinheiro.</p>
+<a class="btn" style="width:100%" href="https://pay.kiwify.com.br/ChBol6H">Quero minha semana resolvida</a></div></section>
+
+<section class="card"><h2 style="margin-top:0">Do seu jeito: qual é o seu objetivo?</h2>
+<p style="color:var(--muted);margin-top:0">Você escolhe o objetivo e o gerador prioriza as refeições certas pra ele — combinando com pessoas, orçamento, tempo e restrições da casa.</p>
+<div class="chips" style="margin:14px 0">
+<span class="chip" aria-pressed="true">Emagrecer</span>
+<span class="chip" aria-pressed="true">Economizar</span>
+<span class="chip" aria-pressed="true">Ganhar massa / proteína</span>
+<span class="chip" aria-pressed="true">Praticidade / tempo</span>
+<span class="chip" aria-pressed="true">Família saudável</span></div>
+<ul class="check">
+<li><b>Emagrecer:</b> refeições mais leves, com proteína e legumes, pensadas para quem quer cuidar da alimentação sem passar fome</li>
+<li><b>Economizar:</b> pratos de custo baixo com ingredientes que rendem a semana toda</li>
+<li><b>Ganhar massa:</b> refeições ricas em proteína — frango, carne, ovo, peixe e feijão</li>
+<li><b>Praticidade:</b> pratos rápidos, de até 25–30 minutos, pra quem chega cansado</li>
+<li><b>Família saudável:</b> o equilíbrio do dia a dia, comida de verdade que todo mundo come</li></ul>
+<p style="font-size:14px;color:var(--muted)">É organização do cardápio de acordo com o seu objetivo — sem promessa de resultado e sem substituir orientação profissional.</p></section>
+
+<section class="card" id="demo"><h2 style="margin-top:0">Teste agora: veja 3 dias do seu cardápio</h2>
+<p style="color:var(--muted);margin-top:0">Escolha o objetivo e quantas pessoas comem. A prévia mostra o começo da semana e um pedaço da lista de compras.</p>
+<label for="demo-obj">Seu objetivo</label>
+<select id="demo-obj"><option value="emagrecer">Emagrecer</option><option value="economizar">Economizar</option><option value="massa">Ganhar massa / proteína</option><option value="praticidade">Praticidade / tempo</option><option value="familia" selected>Família saudável</option></select>
+<label for="demo-pessoas">Quantas pessoas comem?</label>
+<input type="number" id="demo-pessoas" min="1" max="10" value="3">
+<p><button class="btn green" id="demo-gerar" style="width:100%">Mostrar minha prévia</button></p>
+<div id="demo-resultado" aria-live="polite"></div>
+</section>
+
+
+<section class="card"><h2 style="margin-top:0">Bateu vontade de doce?</h2>
+<p style="margin:0">Dentro do produto, você marca o que tem em casa — banana, aveia, cacau, iogurte… — escolhe o objetivo (inclusive emagrecer) e a ocasião, e recebe a recomendação de um doce simples com receita e tempo de preparo. É troca inteligente com o que já está na despensa, sem promessa milagrosa.</p></section>
+
+<section class="card"><h2 style="margin-top:0">Como funciona</h2>
+<ol style="padding-left:20px;margin:0">
+<li><b>Você escolhe o objetivo</b> — emagrecer, economizar, ganhar massa, praticidade ou família saudável — <b>e conta como é a casa:</b> quantas pessoas, orçamento, tempo pra cozinhar e restrições.</li>
+<li><b>O gerador monta a semana:</b> 14 refeições brasileiras simples, sem repetir o mesmo prato.</li>
+<li><b>Não gostou de alguma? Troca com um toque</b> — a lista de compras se ajusta sozinha.</li>
+<li><b>Você compra uma vez só</b>, com quantidade certa. Menos idas ao mercado, menos comida estragando.</li></ol></section>
+
+<section class="card"><h2 style="margin-top:0">O que você recebe</h2><ul class="check">
+<li>Gerador de cardápio semanal personalizado por objetivo (almoço + jantar, 7 dias)</li>
+<li>Lista de compras automática com quantidades por número de pessoas</li>
+<li>Banco com 116 refeições brasileiras simples, etiquetadas por objetivo</li>
+<li>Filtros: vegetariano, sem glúten, sem lactose, orçamento e tempo</li>
+<li>PDF com 12 semanas prontas para imprimir e colar na geladeira</li>
+<li><b>“Bateu vontade de doce?”</b> — marque os ingredientes que tem em casa e receba um doce simples para o seu objetivo e a ocasião</li>
+<li>Funciona no celular, sem instalar nada</li></ul></section>
+
+<section class="card"><h2 style="margin-top:0">Feito pra vida real</h2>
+<p>Não é dieta, não é cardápio de restaurante e não promete milagre. É organização: você decide uma vez, compra certo e cozinha sem travar. Quem usa economiza tempo todo dia e para de jogar comida fora no fim da semana.</p></section>
+
+<img class="heroimg" src="img/semana-marmitas.webp" width="900" height="1125" loading="lazy" alt="Refeições brasileiras organizadas para a semana, com arroz, feijão, frango, salada e legumes">
+<section class="card" id="checkout"><h2 style="margin-top:0">Garanta o seu</h2>
+<div class="price">R$ 47 <small>ou no cartão, conforme o checkout</small></div>
+<a class="btn" style="width:100%" href="https://pay.kiwify.com.br/ChBol6H">Quero minha semana resolvida</a>
+<p style="font-size:14px;color:var(--muted)">Compra protegida pela plataforma de pagamento. Garantia incondicional de 7 dias.</p></section>
+
+<section class="card"><h2 style="margin-top:0">Perguntas frequentes</h2>
+<details><summary>Preciso instalar aplicativo?</summary><p>Não. Funciona direto no navegador do celular ou do computador.</p></details>
+<details><summary>Serve pra família grande ou pra quem mora sozinho?</summary><p>Serve. Você informa quantas pessoas comem e as quantidades da lista se ajustam.</p></details>
+<details><summary>E se eu não gostar de uma refeição?</summary><p>Toque em “trocar” e o gerador coloca outra no lugar, recalculando a lista.</p></details>
+<details><summary>É dieta ou acompanhamento nutricional?</summary><p>Não. É uma ferramenta de organização da cozinha com receitas caseiras simples. Para orientação de saúde, procure um profissional.</p></details>
+<details><summary>Como recebo?</summary><p>Logo após a confirmação do pagamento, você recebe o acesso no e-mail cadastrado.</p></details></section>
+<div class="cta no-print"><a class="btn" style="width:100%;box-shadow:0 6px 20px rgba(0,0,0,.25)" href="https://pay.kiwify.com.br/ChBol6H">Montar minha semana — R$ 47</a></div>
+</main>
+<footer><div class="wrap">Semana Sem Estresse. Produto digital de organização doméstica; resultados de economia variam conforme o uso. Este produto não substitui orientação médica ou nutricional.</div></footer>
+<script>
+const DEMO={
+emagrecer:[["Frango grelhado, arroz integral e brócolis","Sopa de legumes com frango desfiado"],["Tilápia com couve-flor e arroz","Omelete de espinafre e cogumelos"],["Salada de grão-de-bico com atum","Wrap integral de frango e cenoura"]],
+economizar:[["Arroz, feijão carioca e ovo com couve","Macarrão com sardinha e tomate"],["Polenta com carne moída","Sopa de mandioca com frango"],["Arroz de lentilha e salada","Torta de sardinha com tomate"]],
+massa:[["Arroz, feijão preto e frango grelhado","Penne com frango, brócolis e parmesão"],["Bife acebolado com purê","Omelete de queijo com salada"],["Escondidinho de frango com batata-doce","Arroz com atum, milho e ervilha"]],
+praticidade:[["Tapioca de frango com requeijão","Macarrão alho e óleo com brócolis"],["Arroz com atum e legumes","Quesadilla de frango e queijo"],["Cuscuz com ovo e queijo coalho","Salada completa de grão-de-bico"]],
+familia:[["Galinhada com cenoura e cheiro-verde","Sopa de legumes com frango"],["Frango assado com legumes","Macarrão à bolonhesa"],["Arroz, feijão e bife acebolado","Torta de legumes de liquidificador"]]};
+const LISTA={emagrecer:[["peito de frango",150,"g"],["arroz integral",70,"g"],["brócolis",100,"g"],["ovos",2,"un"]],economizar:[["arroz",80,"g"],["feijão carioca",60,"g"],["ovos",2,"un"],["sardinha em lata",80,"g"]],massa:[["peito de frango",150,"g"],["arroz",80,"g"],["feijão preto",60,"g"],["macarrão penne",100,"g"]],praticidade:[["goma de tapioca",70,"g"],["peito de frango",110,"g"],["macarrão espaguete",90,"g"],["queijo muçarela",50,"g"]],familia:[["sobrecoxa de frango",180,"g"],["arroz",80,"g"],["cenoura",80,"g"],["tomate",1,"un"]]};
+document.getElementById('demo-gerar').onclick=function(){
+ const obj=document.getElementById('demo-obj').value;
+ const pessoas=Math.max(1,Math.min(10,+document.getElementById('demo-pessoas').value||1));
+ const dias=['Segunda','Terça','Quarta'];
+ const cards=DEMO[obj].map(function(d,i){return '<div class="demo-day"><b>'+dias[i]+'</b><p><span class="tag">Almoço</span><br>'+d[0]+'</p><p><span class="tag">Jantar</span><br>'+d[1]+'</p></div>';}).join('');
+ const lista=LISTA[obj].map(function(x){const q=x[1]*pessoas;return '<li><span>'+x[0]+'</span><b>'+(q%1?q.toFixed(1).replace('.',','):q)+' '+x[2]+'</b></li>';}).join('');
+ document.getElementById('demo-resultado').innerHTML='<div class="demo-grid">'+cards+'</div><h3>Prévia da lista de compras ('+pessoas+(pessoas>1?' pessoas':' pessoa')+')</h3><ul class="shop">'+lista+'<li class="locked"><span>restante da semana</span><b>quantidades somadas</b></li></ul><p class="demo-note">Quinta a domingo, trocas ilimitadas e a lista completa ficam na versão completa.</p><a class="btn" style="width:100%" href="https://pay.kiwify.com.br/ChBol6H">Desbloquear minha semana completa — R$ 47</a>';
+};
+</script>
+</body></html>
